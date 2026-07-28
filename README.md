@@ -17,7 +17,7 @@ Type 1 and monogenic diabetes involve distinct but sometimes overlapping genetic
 - **Filters applied:**
   - Germline classification: Pathogenic, Likely pathogenic
   - Variation type: Single nucleotide variant
-- **Retrieved:** [add date you downloaded the data]
+- **Retrieved:** 7/28/2026
 - **Format:** CSV export via ClinVar's Download button
 
 ## Project Structure
